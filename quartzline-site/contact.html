@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Contact — Quartzline Home Systems</title>
+<link rel="stylesheet" href="site.css">
+<script async src="https://quartzline-demo.olvami.com/widget.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="index.html">Quartzline Home Systems</a>
+<nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+<span class="phone">(512) 555-0147</span>
+</div></header>
+<main><div class="wrap">
+<h2>Contact</h2>
+<p>Phone: (512) 555-0147 (Mon–Fri 8am–6pm Central)<br>
+Email: <a href="mailto:hello@quartzline.example">hello@quartzline.example</a></p>
+<p>The founder or the coordinator replies within one business day (Monday–Friday) by email, or calls if you left only a phone number.</p>
+<h2>Request a quote</h2>
+<form id="quote" method="get">
+<label for="q-name">Your name</label><input id="q-name" type="text" autocomplete="name" required>
+<label for="q-email">Email</label><input id="q-email" type="email" autocomplete="email">
+<label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel">
+<label for="q-city">City or ZIP of the home</label><input id="q-city" type="text">
+<label for="q-project">Tell us about the project</label><textarea id="q-project"></textarea>
+<button class="button" type="submit">Send request</button>
+</form>
+<p id="sent" class="sent" role="status" hidden>Thank you. This is a demo site: the form is not delivered to anyone.</p>
+<script>
+document.getElementById("quote").addEventListener("submit", function (e) {
+  e.preventDefault();
+  this.hidden = true;
+  var note = document.getElementById("sent");
+  note.hidden = false;
+  note.scrollIntoView({ block: "center" });
+});
+</script>
+</div></main>
+<footer><div class="wrap">
+<p>Quartzline Home Systems · Austin, Texas · (512) 555-0147 · hello@quartzline.example</p>
+<p>Mon–Fri 8am–6pm Central</p>
+<p><a href="https://quartzline-demo.olvami.com/agents">For AI assistants</a></p>
+<p>Fictional demo company. Not a real business.</p>
+</div></footer>
+</body>
+</html>
